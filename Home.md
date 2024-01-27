@@ -14,3 +14,7 @@ Welcome to the DSA wiki!
 
 **Titan**
 
+**Ethos** - ran up
+
+**Timex** 
+
